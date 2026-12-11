@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Eliza 🤖
 
 <div align="center">
@@ -131,3 +132,6 @@ pnpm install --include=optional sharp
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=ai16z/eliza&type=Date)](https://star-history.com/#ai16z/eliza&Date)
+=======
+# VentbuddyAI
+>>>>>>> a70f9816345df5a8b9812bda22964ed10387febf
