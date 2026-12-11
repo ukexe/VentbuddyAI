@@ -1,0 +1,21 @@
+name: Deploy to Railway
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-node@v3
+        with:
+          node-version: '23.x'
+      - run: npm install -g pnpm
+      - run: pnpm install
+      - run: pnpm build
+      - name: Deploy
+        run: curl ${{ secrets.RAILWAY_WEBHOOK_URL }}
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
